@@ -47,6 +47,7 @@ Each faction must exit the dungeon. The one the do so first, wins. In order to
 exit though, you must defeat a final boss.
 
 > We discussed having two win scenarios:
+
 > 1. kill all other players/factions and instantly win the game
 > 2. kill the demon and exit dungeon to win, last man standing in exit room wins
 
