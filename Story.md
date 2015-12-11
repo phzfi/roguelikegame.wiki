@@ -112,4 +112,5 @@ Both cases seem to result in a strategically one-dimensional gameplay experience
 
 Since we don't want to make the boss easier, the better option would be to reintroduce defeating all other players as a victory condition. Rather than diminish the game into a single player one, this would encourage teamplay, as it's much easier to win by duking it out against a few teammates at the end rather than try to manage a free for all. Conversely, as it's very dangerous to go alone, it is likely that a group of 10-16 players would form three to five teams. Without both victory conditions present, it makes little sense to form anything but one or zero teams, which probably is not your intention.
 
+
 Any feedback, comments, or criticism is more than welcome.
