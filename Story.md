@@ -97,3 +97,19 @@ and drops it's health to 50% or something
 
 Dec 10 2015 -
 Nikolas Lahtinen
+
+Dec 11 2015:
+Esa: The implications on strategic dynamics arising from removing one of the victory conditions will most likely result in a far less interesting game, especially from a competetive standpoint.
+
+The main issue I have with this is that there are only two scenarios for ending the game if we make it so that you need teamwork to defeat the boss and can't win in any other way. Here I present them both.
+
+1. Enough players are cooperative
+    - The players will play the game, beat the boss together, and then either everyone wins or it turns into an all-out fight. This reduces the complexity considerably, and it was previously established within the team that having the only climax at the very end is no good.
+2. Not enough players are willing to cooperate
+    - In this case nobody can ever win, as the boss is too strong to defeat individually. It is strategically reasonable not to cooperate with players ahead of you if they require that cooperation in order to win. If this is the case, everyone will have no choice but to find ways to beat the boss themselves. This results in the game not advancing as intended and the dynamics would be utterly broken.
+
+Both cases seem to result in a strategically one-dimensional gameplay experience, which is why I am unable to endorse this proposal without some more rationale.
+
+Since we don't want to make the boss easier, the better option would be to reintroduce defeating all other players as a victory condition. Rather than diminish the game into a single player one, this would encourage teamplay, as it's much easier to win by duking it out against a few teammates at the end rather than try to manage a free for all. Conversely, as it's very dangerous to go alone, it is likely that a group of 10-16 players would form three to five teams. Without both victory conditions present, it makes little sense to form anything but one or zero teams, which probably is not your intention.
+
+Any feedback, comments, or criticism is more than welcome.
