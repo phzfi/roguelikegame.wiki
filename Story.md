@@ -99,6 +99,7 @@ Dec 10 2015 -
 Nikolas Lahtinen
 
 Dec 11 2015:
+
 Esa: The implications on strategic dynamics arising from removing one of the victory conditions will most likely result in a far less interesting game, especially from a competetive standpoint.
 
 The main issue I have with this is that there are only two scenarios for ending the game if we make it so that you need teamwork to defeat the boss and can't win in any other way. Here I present them both.
@@ -112,5 +113,6 @@ Both cases seem to result in a strategically one-dimensional gameplay experience
 
 Since we don't want to make the boss easier, the better option would be to reintroduce defeating all other players as a victory condition. Rather than diminish the game into a single player one, this would encourage teamplay, as it's much easier to win by duking it out against a few teammates at the end rather than try to manage a free for all. Conversely, as it's very dangerous to go alone, it is likely that a group of 10-16 players would form three to five teams. Without both victory conditions present, it makes little sense to form anything but one or zero teams, which probably is not your intention.
 
+----
 
 Any feedback, comments, or criticism is more than welcome.
