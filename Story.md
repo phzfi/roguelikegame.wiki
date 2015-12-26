@@ -102,7 +102,7 @@ Dec 11 2015:
 
 Esa: The implications on strategic dynamics arising from removing one of the victory conditions will most likely result in a far less interesting game, especially from a competetive standpoint.
 
-The main issue I have with this is that there are only two scenarios for ending the game if we make it so that you need teamwork to defeat the boss and can't win in any other way. Here I present them both.
+The main issue I have with this is that there are only two scenarios for ending the game if we make it so that you need teamwork to defeat the boss and can't win in any other way (easily). Here I present them both.
 
 1. Enough players are cooperative
     - The players will play the game, beat the boss together, and then either everyone wins or it turns into an all-out fight. This reduces the complexity considerably, and it was previously established within the team that having the only climax at the very end is no good.
